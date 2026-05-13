@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ shoe.shoe_name }} | KickArt</title>
+    <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
+    <link rel="stylesheet" href="{% static 'css/shoe-view.css' %}">
+    <style>
+        .top-section .description {
+    margin-top: 8px;
+    line-height: 1.5;
+    max-height: calc(1.5em * 10); /* Limit to 7 lines */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 1.2rem;
+  }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 70px; width: 70px;">
+                <span>The Ultimate Hub For Your Brand Search</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'prod-page' %}">Main Page</a></li>
+                <li><a href="{% url 'about' %}">About Us</a></li>
+                {% if request.session.username %}
+                  <li><a href="#">{{ request.session.username }}</a></li>
+                  <li><a href="{% url 'user_logout' %}">Logout</a></li>
+                {% else %}
+                  <li><a href="{% url 'user_login' %}">Login</a></li>
+                {% endif %}
+            </ul>
+        </nav>
+    </header>
+
+    <div class="shoe-section">
+        <div class="shoe-image">
+            <img src="{% static shoe.image %}" alt="{{ shoe.shoe_name }}">
+        </div>
+        <div class="shoe-details">
+            <div class="top-section">
+                <div class="shoe-name">
+                    <h1>{{ shoe.shoe_name }}</h1>
+                </div>
+                <p class="description">
+                    {{ shoe.shoe_desc }}
+                </p>
+            </div>
+            <div class="bottom-section">
+                <div class="size-selection">
+                    <p>Select Size:</p>
+                    <button>7</button>
+                    <button>8</button>
+                    <button>9</button>
+                    <button>10</button>
+                    <button>11</button>
+                </div>
+                <div class="availability">
+                    <span class="selected">Men</span>
+                    <span class="unavailable">Women</span>
+                </div>
+                <div class="price-buy">
+                    <p class="price">₹{{ shoe.price }}</p>
+                    <a href="{{ shoe.url }}" target="_blank">
+                        <button class="buy-now">Buy Now</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 120px;">
+                <p>KickArt - Your Ultimate Shoe Destination</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                   
+                    <li><a href="{% url 'about' %}">About Us</a></li>
+
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Subscribe to our Newsletter</h3>
+                <p>Stay updated with the latest collections and offers!</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-categories">
+                <h3>Shop by Category</h3>
+                <ul>
+                    <li><a href="#">Sneakers</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Casual</a></li>
+                    <li><a href="#">Boots</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>THIS IS A PROJECT WORK FOR EDUCATIONAL PURPOSE ONLY!!</p>
+            <p>&copy; 2024 KickArt. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const buttons = document.querySelectorAll('.size-selection button');
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                buttons.forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                button.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

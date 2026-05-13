@@ -1,0 +1,488 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and General Layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+}
+
+/* Navbar */
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background:#000000;
+    height: 70px; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 1000; 
+}
+
+
+
+  
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo img {
+    height: 90px;
+    width: 100px;
+    margin-right: 10px;
+    z-index: 1000;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+  }
+  
+  .nav-links li {
+    margin: 0 10px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #777;
+  }
+  
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #111;
+    padding-left: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    margin-top: 60px;
+    padding-top: 20px;
+}
+
+
+.sidebar h3 {
+    font-size:20px;
+    margin-bottom: 20px;
+    color: white;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+/* Sidebar Links */
+.sidebar-link {
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px 0;
+    color:white;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+
+.sidebar-link:hover {
+    background-color: #888;
+    cursor: pointer;
+}
+
+
+.sidebar-link.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+/* Spacing between categories */
+.sidebar ul {
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  /* 4 columns for large screens */
+    gap: 20px;
+}
+
+/* Product Card */
+.product-card {
+    background-color:white;
+    border-radius: 8px;
+    height: 350px;
+    overflow: hidden;
+    transition: transform 0.3s ease; 
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Product Card Image */
+.product-card img {
+    width: 200px;        
+    height: 200px;        
+    object-fit: cover;    
+    border-radius: 6px;   
+}
+
+.prod-det{
+  padding: 10px;
+}
+.product-card h4 {
+    font-size: 20px;
+    margin-top: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-decoration: none;
+    color: black;
+}
+
+.product-card p {
+    font-size: 16px;
+    color: #111;
+    margin: 10px 0;
+    height: 50px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-decoration: none;
+}
+
+.product-card span {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+    text-decoration: none;
+}
+
+
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(243, 243, 243, 0.1); /* Slight white background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    visibility: hidden; /* Hidden by default */
+}
+
+/* Rotate Effect */
+.loading-spinner {
+    width:50px;
+    height: 50px;
+    border: 5px solid cornsilk; /* Light grey */
+    border-top: 5px solid rgb(0, 0, 0); /* Blue */
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+.main-content {
+    visibility: visible; 
+}
+
+.footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 20px;
+  margin-left: 220px; /* offset to match main content, avoiding sidebar overlap */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  text-align: left; /* Align logo content to the left */
+}
+
+.footer-logo img {
+  height: 50px; /* Reduced height */
+  width: auto;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 0.9rem; /* Reduced font size */
+  font-weight: bold;
+}
+
+.footer-links,
+.footer-categories,
+.footer-newsletter {
+  flex: 1; /* Make sections flexible */
+  min-width: 200px; /* Ensure sections don’t shrink too much */
+}
+
+.footer-links h3,
+.footer-categories h3,
+.footer-newsletter h3 {
+  font-size: 1rem; /* Reduced font size */
+  margin-bottom: 8px;
+}
+
+.footer-links ul,
+.footer-categories ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li,
+.footer-categories ul li {
+  margin: 5px 0;
+}
+
+.footer-links a,
+.footer-categories a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem; /* Reduced font size */
+  transition: color 0.3s;
+}
+
+.footer-links a:hover,
+.footer-categories a:hover {
+  color: #f1c40f;
+}
+
+.footer-newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-newsletter form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-newsletter input {
+  flex: 1;
+  padding: 8px; /* Reduced padding */
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  font-size: 0.9rem; /* Reduced font size */
+}
+
+.footer-newsletter button {
+  padding: 8px 15px; /* Reduced padding */
+  background-color: #fa9d9d;
+  color: #28133a;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem; /* Reduced font size */
+  transition: background-color 0.3s;
+}
+
+.footer-newsletter button:hover {
+  background-color: #e1b307;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 0.8rem; /* Reduced font size */
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2); /* Subtle separator */
+  padding-top: 10px;
+}
+
+/* Responsive Design Adjustments */
+/* For small screens (mobile) */
+/* For small screens (mobile) */
+@media screen and (max-width: 768px) {
+
+  /* Navbar */
+  header nav {
+    flex-direction: column; /* Stack the navbar items vertically */
+    align-items: center;
+    padding: 15px;
+  }
+  
+  .nav-links {
+    flex-direction: column;
+    margin-top: 10px;
+    text-align: center; /* Center-align links for mobile */
+  }
+  
+  .nav-links li {
+    margin: 5px 0;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: 100%; /* Make the sidebar take the full width */
+    height: auto;
+    position: static; /* Remove fixed position for mobile */
+    margin-top: 70px; /* Adjust margin to prevent overlap with navbar */
+    padding: 15px;
+    box-shadow: none;
+    z-index: 999;
+  }
+
+  .sidebar h3 {
+    font-size: 18px;
+    text-align: center; /* Center-align the heading */
+  }
+
+  .sidebar-link {
+    font-size: 14px;
+    text-align: center; /* Center-align sidebar links */
+    margin-bottom: 10px;
+  }
+
+  /* Main Content Area */
+  .main-content {
+    margin-left: 0; /* Remove any left margin */
+    width: 100%; /* Full width available for content */
+    padding: 15px;
+  }
+
+  /* Product Grid (for mobile) */
+  .product-grid {
+    grid-template-columns: 1fr;  /* Single column for mobile */
+    gap: 15px;  /* Adjust the gap for better spacing */
+  }
+
+  .product-card {
+    height: auto;
+    padding: 10px;
+    text-align: center; /* Center-align content in product card */
+  }
+
+  .product-card img {
+    width: 100%;  /* Make image responsive */
+    height: auto;
+    margin-bottom: 10px;  /* Add space below the image */
+  }
+
+  /* Footer */
+  .footer {
+    margin-left: 0; /* no sidebar on mobile */
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-logo {
+    text-align: center;
+  }
+
+  .footer-newsletter {
+    align-items: center;
+  }
+
+  .footer-newsletter form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-newsletter input,
+  .footer-newsletter button {
+    width: 100%;  /* Ensure inputs and buttons are full-width */
+    margin: 5px 0;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+}
+
+/* For tablets (medium screens) */
+@media screen and (max-width: 1024px) {
+
+  /* Navbar */
+  header nav {
+    padding: 15px;
+  }
+
+  .sidebar {
+    width: 100%;
+    margin-top: 70px;
+    padding: 15px;
+  }
+
+  .sidebar h3 {
+    font-size: 18px;
+  }
+
+  .sidebar-link {
+    font-size: 16px;
+  }
+
+  /* Product Grid */
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);  /* 3 columns for medium screens */
+  }
+
+  .product-card {
+    height: auto;
+    padding: 10px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-logo {
+    text-align: center;
+  }
+
+  .footer-newsletter form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-newsletter input,
+  .footer-newsletter button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}

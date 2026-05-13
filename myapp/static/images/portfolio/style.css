@@ -1,0 +1,149 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Shared Background Container */
+  .main-container {
+    background: linear-gradient(70deg, #d83e3e, #6a11cb, #2575fc, #ff6b6b, #ffcc33);
+    background-size: 400% 400%;
+    animation: gradientBackground 10s ease infinite;
+    color: #fff;
+  }
+  
+  /* Header */
+  header {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .header-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    justify-content: space-between;
+  }
+  
+  .logo h1 {
+    margin: 0;
+    font-size: 1.5em;
+  }
+  
+  .center-nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1em;
+    padding: 5px 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+  }
+  
+  .right-nav a {
+    font-weight: bold;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: #fff; 
+    text-decoration: none;
+  }
+  
+  .right-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Intro Section */
+  .intro-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 60px); /* Adjusting height minus header */
+    padding: 20px;
+  }
+  
+  .intro-left img {
+     max-width: 400px;
+    max-height:350px;
+    border-radius: 0%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  .intro-right {
+    margin-left: 50px;
+    text-align: left;
+  }
+  
+  .intro-right h2 {
+    font-size: 1.5em;
+    margin: 0;
+  }
+  
+  .intro-right h1 {
+    font-size: 3em;
+    margin: 10px 0;
+    font-weight: bold;
+  }
+  
+  .intro-right p {
+    font-size: 1em;
+    margin: 10px 0 20px;
+  }
+  
+  .buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  .btn.secondary {
+    background-color: #fff;
+    color: #333;
+  }
+  
+  .btn.secondary:hover {
+    background-color: #f0f0f0;
+  }
+  
+
+
+  @keyframes gradientBackground {
+    0% {
+      background-position: 0% 50%;
+    }
+    33% {
+      background-position: 50% 50%;
+    }
+    66% {
+      background-position: 100% 50%; 
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  

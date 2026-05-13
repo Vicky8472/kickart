@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List Page</title>
+    <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
+    <link rel="stylesheet" href="{% static 'css/prod-page.css' %}">
+
+    <style>
+        .main-content {
+            margin-left: 220px;
+            padding: 20px;
+            margin-top: 60px; /* Offset content to avoid navbar */
+            background-image: url("{% static 'images/bg1.jpg' %}");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: brightness(100%);
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+          <div class="logo">
+            <img src="{% static 'images/logos.png' %}" alt="Kickart Logo" style="height: 70px; width: 70px;">
+            <span>The Ultimate Hub For Your Brand Search</span>
+          </div>
+
+          <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About Us</a></li>
+            {% if request.session.username %}
+              <li><a href="#">{{ request.session.username }}</a></li>
+              <li><a href="{% url 'user_logout' %}">Logout</a></li>
+            {% else %}
+              <li><a href="{% url 'user_login' %}">Login</a></li>
+            {% endif %}
+          </ul>
+        </nav>
+    </header>
+    
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>Categories</h3>
+        <ul>
+            <li><a href="?category=all" class="sidebar-link active">All</a></li>
+            <li><a href="?category=Sports" class="sidebar-link">Sports</a></li>
+            <li><a href="?category=Sneakers" class="sidebar-link">Sneakers</a></li>
+            <li><a href="?category=Casual" class="sidebar-link">Casual</a></li>
+            <li><a href="?category=Boots" class="sidebar-link">Boots</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main">
+        <div class="main-content">
+            <div class="product-grid">
+                <!-- Product Cards -->
+                {% for shoe in shoes %}
+                <div class="product-card" data-category="{{ shoe.category }}">
+                    <a href="{% url 'shoe-view' id=shoe.id %}" style="text-decoration: none;">  <!-- Correct the URL with shoe.id -->
+                        <img src="{% static shoe.image %}" alt="{{ shoe.shoe_name }}">
+                    </a>
+                        <div class="prod-det">
+                            <h4>{{ shoe.shoe_name }}</h4>
+                            <p>{{ shoe.shoe_desc }}</p>
+                            <span>₹{{ shoe.price }}</span>
+                        </div>
+                    
+
+                   
+                </div>
+                {% empty %}
+                    <p>No shoes available.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <div id="loading-screen">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 100px;">
+                <p>KickArt - Your Ultimate Shoe Destination</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <!-- Removed the About Us link -->
+                    <li><a>Contact us</a></li>
+                    <li><a>Terms of Service</a></li>
+                    <li><a>Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-categories">
+                <h3>Shop by Category</h3>
+                <ul>
+                    <li><a href="#">Sneakers</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Casual</a></li>
+                    <li><a href="#">Boots</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>THIS IS A PROJECT WORK FOR EDUCATIONAL PURPOSE ONLY!!</p>
+            <p>&copy; 2024 KickArt. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+
+    <script src="{% static 'js/category.js' %}"></script>
+
+</body>
+</html>

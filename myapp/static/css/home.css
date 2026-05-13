@@ -1,0 +1,648 @@
+/* Reset and Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color:slateblue;
+    color: #fff;
+    overflow-x: hidden;
+  }
+  
+
+  header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    background: rgba(10, 12, 14, 0.9); 
+    height: 75px; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 1000; 
+}
+
+
+  
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+  
+
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+  }
+  
+  .nav-links li {
+    margin: 0 10px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #777;
+  }
+
+  .hero {
+    position: relative;
+    height: 80vh; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    overflow: hidden;
+    margin-top: 70px;
+  }
+  
+  .hero-text {
+    position: relative;
+    z-index: 2;
+    max-width: 40%;
+    color: #fff;
+    margin-top: 60px;
+    margin-left: 10px;
+  }
+  
+  .hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .hero-text p {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+  
+  .kik {
+    color: crimson;
+  }
+  
+  .explore-btn {
+    padding: 15px 30px;
+    background:#007a8c; /* New gradient: Coral to Red */
+    color: #ffffff; /* White text for contrast */
+    border: none;
+    border-radius: 50px; /* Rounded corners for a smooth, modern shape */
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease; /* Smooth transition for color and scaling */
+  }
+  
+  .explore-btn:hover {
+    background: linear-gradient(155deg, #e74c3c, #c0392b); 
+    transform: scale(1.02); 
+  }
+  
+  .explore-btn:active {
+    transform: scale(0.98); /* Shrinks the button slightly when clicked */
+  }
+  
+  
+  .hero-images {
+    position: relative;
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  
+  .shoe-container {
+    position: relative;
+    width: 400px; 
+    height: 400px;
+    overflow: hidden; 
+    border: 2px solid #fff;
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+     border-radius: 30px;
+  }
+  
+  .main-shoe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+  }
+  
+
+
+    .carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(244, 109, 109, 0.5);
+    color: white;
+    border: none;
+    font-size: 1rem;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 2;
+  }
+  
+  .prev {
+    left: 240px;
+  }
+  
+  .next {
+    right: 8px;
+  }
+  
+  .carousel-arrow:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  
+
+  .con-1 {
+    display: flex;
+    align-items: center; /* Vertically align content */
+    justify-content: space-between; /* Space out text and image */
+    padding: 30px;
+    background-color:rgba(255, 250, 205, 0.871); /* Light teal background for sneakers */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+    transition: transform 0.3s ease; /* Smooth hover effect */
+    margin: 20px auto;
+    max-width: 90%;
+    gap: 20px;
+  }
+  
+  .con-1 .text-container {
+    flex: 1; 
+    padding: 10px 20px;
+    text-align: left; /* Align text to the left */
+  }
+  
+  .con-1 .text-container h2 {
+    font-size: 2rem;
+    color: #007a8c; /* Deep teal for title */
+    margin-bottom: 10px;
+  }
+  
+  .con-1 .text-container p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .con-1 .text-container button {
+    padding: 10px 20px;
+    background-color: #238aad;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .con-1 .text-container button:hover {
+    background-color: #005960;
+  }
+  
+  .con-1 .image-container {
+    flex: 1; 
+    text-align: center;
+  }
+  
+  .con-1 .image-container img {
+    max-width: 100%; 
+    border-radius: 10px;
+    max-height: 500px;
+  }
+  
+  /* Responsive design */
+
+ /* Styling for con-2 container */
+.con-2 {
+  display: flex;
+  align-items: center; /* Vertically align content */
+  justify-content: space-between; /* Space out image and text */
+  padding: 30px;
+  background-color: rgba(255, 250, 205, 0.871); /* Light background color */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+  transition: transform 0.3s ease; /* Smooth hover effect */
+  margin: 20px auto;
+  max-width: 90%;
+  gap: 20px;
+}
+
+/* Styling for con-3 container */
+.con-3 {
+  display: flex;
+  align-items: center; /* Vertically align content */
+  justify-content: space-between; /* Space out image and text */
+  padding: 30px;
+  background-color: rgba(255, 250, 205, 0.871); /* Light background color */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+  transition: transform 0.3s ease; /* Smooth hover effect */
+  margin: 20px auto;
+  max-width: 90%;
+  gap: 20px;
+}
+
+/* Image container styling */
+.con-2 .image-container,
+.con-3 .image-container {
+  flex: 1; /* Occupies half of the container space */
+  text-align: center;
+}
+
+.con-2 .image-container img,
+.con-3 .image-container img {
+  max-width: 100%; 
+  border-radius: 10px;
+  max-height: 500px;
+}
+
+/* Text container styling */
+.con-2 .text-container,
+.con-3 .text-container {
+  flex: 1; /* Occupies the other half of the container space */
+  padding: 10px 20px;
+}
+
+.con-2 .text-container h2,
+.con-3 .text-container h2 {
+  font-size: 2rem;
+  color: #8f0000; /* Theme color */
+  margin-bottom: 10px;
+}
+
+.con-2 .text-container p,
+.con-3 .text-container p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.con-2 .text-container button,
+.con-3 .text-container button {
+  padding: 10px 20px;
+  background-color: #238aad;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.con-2 .text-container button:hover,
+.con-3 .text-container button:hover {
+  background-color: #cc7a00;
+}
+
+
+
+/* For the casual section, make the image on the left and text on the right */
+.con-3 {
+  flex-direction: row-reverse; /* This swaps the positions of the image and text */
+}
+
+/* Styling for con-4 container */
+.con-4 {
+  display: flex;
+  align-items: center; /* Vertically align content */
+  justify-content: space-between; /* Space out image and text */
+  padding: 30px;
+  background-color: rgba(255, 250, 205, 0.871); /* Light background color */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+  transition: transform 0.3s ease; /* Smooth hover effect */
+  margin: 20px auto;
+  max-width: 90%;
+  gap: 20px;
+}
+
+
+.con-4 .image-container {
+  flex: 1; 
+  text-align: center;
+}
+
+.con-4 .image-container img {
+  max-width: 100%; 
+  border-radius: 10px;
+  max-height: 500px;
+}
+
+/* Text container styling */
+.con-4 .text-container {
+  flex: 1; 
+  padding: 10px 20px;
+}
+
+.con-4 .text-container h2 {
+  font-size: 2rem;
+  color: #8f0000;
+  margin-bottom: 10px;
+}
+
+.con-4 .text-container p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.con-4 .text-container button {
+  padding: 10px 20px;
+  background-color: #238aad;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.con-4 .text-container button:hover {
+  background-color: #cc7a00;
+}
+
+
+  
+.footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.footer-logo img {
+  height: 50px;
+  width: auto;
+  margin-bottom: 10px;
+}
+
+.footer-links, .footer-categories, .footer-right {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-links h3, .footer-categories h3, .footer-right h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.footer-links ul, .footer-categories ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links a, .footer-categories a, .footer-right a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover, .footer-categories a:hover, .footer-right a:hover {
+  color: #f1c40f;
+}
+
+.footer-right form {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-right input {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+.footer-right button {
+  padding: 8px 15px;
+  background-color: #fa9d9d;
+  color: #28133a;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.footer-right button:hover {
+  background-color: #e1b307;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+}
+
+  
+/* Responsive Design Adjustments */
+/* For small screens (mobile) */
+@media screen and (max-width: 768px) {
+
+  /* Header Navigation */
+  header nav {
+    flex-direction: column; /* Stack nav items vertically */
+    align-items: center; /* Center align items */
+    padding: 15px;
+    height: auto;
+    position: relative;
+  }
+
+  .logo {
+    margin-bottom: 15px; /* Space between logo and navigation */
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%; /* Ensure links take full width */
+    margin-top: 10px;
+    align-items: center; /* Center the links */
+    display: flex; /* Ensure flex is active */
+    justify-content: center; /* Align center vertically */
+  }
+
+  .nav-links li {
+    margin: 5px 0;
+    text-align: center; /* Center the text */
+    width: auto; /* Allow the links to take as much width as necessary */
+  }
+
+  .nav-links a {
+    padding: 10px 20px; /* Adjust padding for better spacing */
+    display: inline-block; /* Make links inline so they don't break to a new line */
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    color: #777;
+  }
+
+  /* Hero Section */
+  .hero {
+    flex-direction: column; /* Stack text and image vertically */
+    margin-top: 100px; /* Ensure hero content is below the fixed header */
+    text-align: center; 
+    padding: 20px;
+    height: auto;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .hero-images {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .shoe-container {
+    width: 100%;
+    height: auto;
+    border: none;
+  }
+
+  /* Con-1, Con-2, Con-3, Con-4 Section */
+  .con-1, .con-2, .con-3, .con-4 {
+    flex-direction: column; /* Stack content vertically */
+    gap: 20px;
+    max-width: 100%;
+    padding: 20px;
+    margin: 10px 0;
+  }
+
+  .con-1 .text-container,
+  .con-2 .text-container,
+  .con-3 .text-container,
+  .con-4 .text-container {
+    text-align: center; /* Center the text */
+    padding: 10px;
+  }
+
+  .con-1 .image-container,
+  .con-2 .image-container,
+  .con-3 .image-container,
+  .con-4 .image-container {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right form {
+    flex-direction: column;
+  }
+
+  .footer-right input,
+  .footer-right button {
+    width: 100%; /* Full width on small screens */
+    margin-top: 10px;
+  }
+
+  .footer-bottom {
+    font-size: 1rem;
+    padding-top: 20px;
+  }
+  .carousel-arrow {
+    font-size: 0.9rem; /* Slightly smaller font size */
+    padding: 8px; /* Adjust padding */
+  }
+
+  .prev {
+    left: 1%; /* Adjust position for mobile */
+  }
+
+  .next {
+    right: 1%; /* Adjust position for mobile */
+  }
+}
+
+
+
+/* For tablets (medium screens) */
+@media screen and (max-width: 1024px) {
+  header nav {
+    padding: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 80%;
+    margin-top: 40px;
+  }
+
+  .hero-images {
+    width: 80%;
+    margin-top: 30px;
+  }
+
+  .con-1, .con-2, .con-3, .con-4 {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right input,
+  .footer-right button {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .carousel-arrow {
+    font-size: 1.1rem; /* Slightly smaller font size */
+    padding: 12px; /* Adjust padding */
+  }
+
+  .prev {
+    left: 20%; /* Adjust left position for tablets */
+  }
+
+  .next {
+    right: 20%; /* Adjust right position for tablets */
+  }
+}
+
+

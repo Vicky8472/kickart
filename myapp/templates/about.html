@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  {% load static %}
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - KickArt</title>
+  <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
+  <link rel="stylesheet" href="{% static 'css/about.css' %}">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 70px; width: 70px;">
+        <span>The Ultimate Hub For Your Brand Search</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="{% url 'home' %}">Home</a></li>
+        
+      </ul> 
+    </nav>
+  </header>
+
+  <!-- About Us Header -->
+  <div class="about-header">About Us</div>
+
+  <!-- Page Content -->
+  <div class="container">
+    <section>
+      <h2>Welcome to KickArt</h2>
+      <p>
+        At KickArt, we believe that every step matters. That's why we bring you the finest collection of shoes from leading global brands, carefully curated to match your style, comfort, and performance needs. Whether you're hitting the track, walking the streets, or making a bold statement, KickArt has got you covered.
+      </p>
+    </section>
+
+    <section>
+      <h2>Our Philosophy</h2>
+      <p>
+        We’re driven by the belief that shoes are more than just an accessory—they're a reflection of your personality. Our mission is to make premium footwear accessible to everyone, while delivering an exceptional shopping experience that combines convenience with a touch of flair.
+      </p>
+    </section>
+
+    <section>
+      <h2>What We Offer</h2>
+      <p>
+        - A diverse range of styles, from sporty to casual, trendy to timeless.<br>
+        - An intuitive, user-friendly platform designed for effortless browsing.<br>
+        - High-quality visuals and smooth navigation for a delightful online shopping experience.
+      </p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 KickArt. Crafted with passion and precision. <a href="#">Back to Top</a></p>
+  </footer>
+</body>
+</html>

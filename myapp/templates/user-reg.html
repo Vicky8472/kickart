@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="{% static 'css/user-reg.css' %}">
+</head>
+<body style=" background-color: #2b1c1c;">
+  <div class="form-logo">
+    <img src="{% static 'images/logos.png' %}" alt="Brand Logo" class="logo" style="height: 100px;width: auto;border-radius: 0% ;">
+  </div>
+
+  
+
+  <!-- Form Container -->
+  <div class="container">
+    <div class="form-section">
+      <h1>Sign Up</h1>
+      <p class="message">Create your KickArt account.</p>
+      {% if username_exists %}
+        <p style="color:#ff4d4d; background:rgba(255,77,77,0.1); border:1px solid #ff4d4d; padding:10px 14px; border-radius:6px; margin-bottom:12px;">Username already taken. Please choose a different one.</p>
+      {% endif %}
+      {% if email_exists %}
+        <p style="color:#ff4d4d; background:rgba(255,77,77,0.1); border:1px solid #ff4d4d; padding:10px 14px; border-radius:6px; margin-bottom:12px;">An account with that email already exists.</p>
+      {% endif %}
+      <form method="POST" action="{% url 'user_register' %}">
+        {% csrf_token %}
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Create password" required>
+        </div>
+        <button type="submit" class="register-btn">Register</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Already have an account? <a href="{% url 'user_login' %}">Sign In</a>
+  </div>
+</body>
+</html>

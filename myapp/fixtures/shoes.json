@@ -1,0 +1,614 @@
+[
+{
+  "model": "myapp.shoe",
+  "pk": 9,
+  "fields": {
+    "shoe_name": "Nike Dunk Low By You",
+    "shoe_desc": "Our icon, your way. Whether you're on the go or going out on the town, this Dunk has just the right amount of flash to keep you shining. Smooth or pebbled leather is combined with reflective design options on the Swoosh logo and backtab for a look that's so you.",
+    "price": "12795.00",
+    "image": "images/sn1.jpg",
+    "category": "Sneakers",
+    "url": "https://www.nike.com/in/u/custom-nike-dunk-low-shoes-by-you-10002017/4403433442"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 10,
+  "fields": {
+    "shoe_name": "White Colourblocked Lace Up Sneakers",
+    "shoe_desc": "Step up your sneaker game with these fresh White Colourblocked Lace Up Sneakers for men! Designed to elevate your style, these kicks boast a playful logo text print that adds a touch of personality to any outfit.",
+    "price": "2799.00",
+    "image": "images/sn2.jpg",
+    "category": "Sneakers",
+    "url": "https://www.jackjones.in/sneakers-footwear-jj/272978702-brilliant-white"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 11,
+  "fields": {
+    "shoe_name": "Jurassic Park: Prehistoric Drive",
+    "shoe_desc": "Step into style and comfort with these Low Top Shoes, the perfect blend of casual cool and everyday wear. Crafted with premium materials and a sleek design, these shoes are ready to take you from morning meetings to evening outings with ease.",
+    "price": "2999.00",
+    "image": "images/sn3.jpg",
+    "category": "Sneakers",
+    "url": "https://www.thesouledstore.com/product/jurassic-park-prehistoric-men-low-top-sneakers?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 12,
+  "fields": {
+    "shoe_name": "Urban Blaze: Hawkins",
+    "shoe_desc": "Shop for UBZ: Hawkins Men Low Top Sneakers at The Souled Store.Upper material is made of Suede and PU that is comfortable, lightweight, easy to clean, and can be paired with a wide range of outfits.\r\nThe sole is made of TPR which provides high grip, is water resistant and flexible.",
+    "price": "2699.00",
+    "image": "images/sn4.jpg",
+    "category": "Sneakers",
+    "url": "https://www.thesouledstore.com/product/ubz-hawkins-men-low-top-sneakers?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 13,
+  "fields": {
+    "shoe_name": "Wolverine X Deadpool",
+    "shoe_desc": "Shop for Wolverine X Deadpool Men High Top Sneakers at The Souled Store.Upper material is made of Put that is comfortable, breathable and easy to clean.\r\nThe sole is made of TPR which which is lightweight, water resistant, and flexible.\r\nCushioned insole with soft breathable lining.",
+    "price": "2999.00",
+    "image": "images/sn5.jpg",
+    "category": "Sneakers",
+    "url": "https://www.thesouledstore.com/product/marvel-deadpool-x-wolverine-mens-high-top-shoes?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 14,
+  "fields": {
+    "shoe_name": "Urban Blaze: Latte",
+    "shoe_desc": "Upper material is made of Suede and PU that is comfortable, lightweight, easy to clean, and can be paired with a wide range of outfits.\r\nThe sole is made of TPR which provides high grip, is water resistant and flexible.\r\nCushioned insole with soft breathable lining.\r\nDutch support for extra comfort",
+    "price": "2799.00",
+    "image": "images/c1.jpg",
+    "category": "Casual",
+    "url": "https://www.thesouledstore.com/product/urban-blaze-buttery-yellow-mens-low-top-shoes?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 15,
+  "fields": {
+    "shoe_name": "Urban Blaze: Hawkins",
+    "shoe_desc": "Upper material is made of Suede and PU that is comfortable, lightweight, easy to clean, and can be paired with a wide range of outfits.\r\nThe sole is made of TPR which provides high grip, is water resistant and flexible.\r\nCushioned insole with soft breathable lining.\r\nDutch support for extra comfort.",
+    "price": "2699.00",
+    "image": "images/c2.jpg",
+    "category": "Casual",
+    "url": "https://www.thesouledstore.com/product/ubz-hawkins-men-low-top-sneakers?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 16,
+  "fields": {
+    "shoe_name": "Stitched Together: Vol 1",
+    "shoe_desc": "Upper material is made of Canvas, Corduroy and Popcorn textured fabric that is comfortable, breathable and easy to clean.\r\nThe sole is made of TPR which which is lightweight, water resistant, and flexible.Cushioned insole with soft breathable lining.\r\nDutch support for extra comfort.",
+    "price": "2699.00",
+    "image": "images/c3.jpg",
+    "category": "Casual",
+    "url": "https://www.thesouledstore.com/product/tss-originals-stormy-sky-men-low-top-sneakers?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 17,
+  "fields": {
+    "shoe_name": "Urban Blaze: Rock Salt",
+    "shoe_desc": "Upper material is made from textured PU and synthetic nubuck that is comfortable and easy to clean.\r\nThe sole is made of TPR which which is lightweight, water resistant, and flexible.\r\nCushioned insole with soft breathable lining.\r\nDutch support for extra comfort.",
+    "price": "1899.00",
+    "image": "images/c4.jpg",
+    "category": "Casual",
+    "url": "https://www.thesouledstore.com/product/tss-originals-strawberry-cream-men-low-top-sneakers?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 18,
+  "fields": {
+    "shoe_name": "Urban Blaze: Racer",
+    "shoe_desc": "Upper material is made of PU that is comfortable, lightweight, easy to clean, and can be paired with a wide range of outfits.\r\nThe sole is made of TPR which provides high grip, is water resistant, and flexible.\r\nCushioned insole with soft breathable lining",
+    "price": "2699.00",
+    "image": "images/c5.jpg",
+    "category": "Casual",
+    "url": "https://www.thesouledstore.com/product/ubz-racer-men-low-top-sneakers?gte=1"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 19,
+  "fields": {
+    "shoe_name": "Red Tape Men White Walking Shoes",
+    "shoe_desc": "Freshen up your gym look whilst you ace your fitness sessions by sliding into these pitch black sport shoes from the Red Tape collection. Crafted for men using flexible textile material, these lace-ups feature brand logo patch on the side panel and a ribbed collar.",
+    "price": "2589.00",
+    "image": "images/sp1.jpg",
+    "category": "Sports",
+    "url": "https://www.amazon.in/Red-Tape-Athleisure-Cushioning-Technology/dp/B0DHX3V8LN?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A308UAONH2VPLZ"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 21,
+  "fields": {
+    "shoe_name": "Mercurial Superfly 10 Club MG Football Shoes For Men",
+    "shoe_desc": "Whether you're starting out or just playing for fun, the Club boot gets you on the pitch without compromising on quality. The Superfly 10 is made with speed in mind. Mix that velocity with touch and comfort? It’s goal time.",
+    "price": "5995.00",
+    "image": "images/sp2.jpg",
+    "category": "Sports",
+    "url": "https://www.flipkart.com/nike-mercurial-superfly-10-club-mg-football-shoes-men/p/itm9942218004b8a"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 22,
+  "fields": {
+    "shoe_name": "Mercurial Superfly 9 Club Multi-Ground High-Top Football Shoes For Men",
+    "shoe_desc": "Instantly tilt the pitch in the bold design of the light and low-to-the-ground Superfly 9 Club MG. Fast is in the Air.",
+    "price": "5995.00",
+    "image": "images/sp3.jpg",
+    "category": "Sports",
+    "url": "https://www.flipkart.com/nike-mercurial-superfly-9-club-multi-ground-high-top-football-shoes-men/p/itmd04115558d19b"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 23,
+  "fields": {
+    "shoe_name": "PRO ENCOUNTER 10 Football Shoes For Men",
+    "shoe_desc": "The NIVIA Pro Encounter 10 Football Shoes / Studs are comfortable, and Durable., PVC synthetic leather upper for incredible ball feel and reduced weight. Inter polyester cloth reinforcement offer increased stability and support .",
+    "price": "1081.00",
+    "image": "images/sp4.jpg",
+    "category": "Sports",
+    "url": "https://www.flipkart.com/nivia-pro-encounter-10-football-shoes-men/p/itme9b793b25eb1f?pid=SHOGS2F742UXDP6E&lid=LSTSHOGS2F742UXDP6EOYJ4PT&marketplace=FLIPKART&store=osp%2Fcil%2F1cu&srno=b_1_39&otracker=browse&fm=organic&iid=6387e714-1599-49e6-b69e-2651d1ee"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 24,
+  "fields": {
+    "shoe_name": "Juniper Trail 3 Running Shoes For Men",
+    "shoe_desc": "Embrace the hilly terrain in the Juniper Trail 3. Our Trail ATC outsole helps keep you upright for your trails. And we made the midsole and upper softer and more flexible compared with the previous iteration.",
+    "price": "7495.00",
+    "image": "images/sp5.jpg",
+    "category": "Sports",
+    "url": "https://www.flipkart.com/nike-juniper-trail-3-running-shoes-men/p/itm33c21d9f1709c?pid=SHOH29RTK4YYSGDT&lid=LSTSHOH29RTK4YYSGDTWNLZR1&marketplace=FLIPKART&q=sports+shoes+nike&store=osp%2Fcil%2F1cu&srno=s_1_18&otracker=search&otracker1=search&fm=Search&iid"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 25,
+  "fields": {
+    "shoe_name": "Neo Motorsports Boots For Men",
+    "shoe_desc": "Step into style and comfort with the Ducati Neo Motorsports Boots for men, designed for the modern adventurer. Crafted with precision, these boots boast a sleek yet rugged design, perfect for casual outings or thrilling rides.",
+    "price": "1074.00",
+    "image": "images/b1.jpg",
+    "category": "Boots",
+    "url": "https://www.flipkart.com/ducati-neo-motorsports-boots-men/p/itm81d17d6d5890e?pid=SHOGQH7BGZ98WBKU&lid=LSTSHOGQH7BGZ98WBKUEIQRID&marketplace=FLIPKART&q=boots&store=osp&srno=s_1_16&otracker=search&otracker1=search&fm=Search&iid=0727649b-725e-4aa0-823b-67827"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 26,
+  "fields": {
+    "shoe_name": "Mens Leather Boots For Men",
+    "shoe_desc": "Experience a perfect blend of style and performance with the Ducati Neo Motorsports Boots for men. Designed for those who seek adventure and sophistication, these boots feature a sleek yet sturdy build.",
+    "price": "1074.00",
+    "image": "images/b2.jpg",
+    "category": "Boots",
+    "url": "https://www.flipkart.com/ducati-neo-motorsports-boots-men/p/itm81d17d6d5890e?pid=SHOGQH7BGZ98WBKU&lid=LSTSHOGQH7BGZ98WBKUEIQRID&marketplace=FLIPKART&q=boots&store=osp&srno=s_1_16&otracker=search&otracker1=search&fm=Search&iid=0727649b-725e-4aa0-823b-67827"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 27,
+  "fields": {
+    "shoe_name": "Boots For Men",
+    "shoe_desc": "Experience a perfect blend of style and performance with the Ducati Neo Motorsports Boots for men. Designed for those who seek adventure and sophistication, these boots feature a sleek yet sturdy build, making them suitable for both urban and rugged environments.",
+    "price": "2940.00",
+    "image": "images/b3.jpg",
+    "category": "Boots",
+    "url": "https://www.flipkart.com/woodland-boots-men/p/itm380d326650cb6?pid=SHOGMRYGK2FGZ7SM&lid=LSTSHOGMRYGK2FGZ7SMISJL4U&marketplace=FLIPKART&q=boots&store=osp&srno=s_1_16&otracker=search&otracker1=search&fm=Search&iid=31b79cc1-1965-4c56-9aaf-e4c7539074eb.SHOGMR"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 28,
+  "fields": {
+    "shoe_name": "green gang woodland",
+    "shoe_desc": "Redefine rugged elegance with Woodland Boots for men, designed to elevate your outdoor adventures. Known for their superior craftsmanship, these boots feature a robust design with a premium leather upper, ensuring durability and a classic look.",
+    "price": "2940.00",
+    "image": "images/b4.jpg",
+    "category": "Boots",
+    "url": "https://www.flipkart.com/woodland-boots-men/p/itm380d326650cb6?pid=SHOGMRYGK2FGZ7SM&lid=LSTSHOGMRYGK2FGZ7SMISJL4U&marketplace=FLIPKART&q=boots&store=osp&srno=s_1_16&otracker=search&otracker1=search&fm=Search&iid=31b79cc1-1965-4c56-9aaf-e4c7539074eb.SHOGMR"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 29,
+  "fields": {
+    "shoe_name": "brown boots",
+    "shoe_desc": "Gear up for adventure with Woodland Boots for men, crafted for durability and style. These rugged boots feature a sturdy leather upper, comfortable cushioning, and an anti-slip outsole for exceptional grip.",
+    "price": "3068.00",
+    "image": "images/b5.jpg",
+    "category": "Boots",
+    "url": "https://www.flipkart.com/woodland-boots-men/p/itm0177550b81165?pid=SHOGMRYGVHHAZH5M&lid=LSTSHOGMRYGVHHAZH5MHYWIUE&marketplace=FLIPKART&q=boots&store=osp&srno=s_2_46&otracker=search&otracker1=search&fm=Search&iid=b813b85d-6d1f-4b0b-8416-2046030c3790.SHOGMR"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 30,
+  "fields": {
+    "shoe_name": "Ashtang Gold",
+    "shoe_desc": "The ultimate gold/black finish on shoes stands out on the ground, made for players who really want to outshine and perform well in the game. Ashtang shoes are built to help players be faster and have top-notch control on the ball to win the game. PU synthetic leather with knitted collar rib and TPU film. The TPU embossed toe front offers excellent ball control and tackling.",
+    "price": "2120.00",
+    "image": "images/s6.jpg",
+    "category": "Sports",
+    "url": "https://www.niviasports.com/products/ashtang-gold-636"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 31,
+  "fields": {
+    "shoe_name": "ATE Sprint Gold Running Shoe",
+    "shoe_desc": "Proven Excellence: ATE Gold Sprint Running Spikes embody two decades of athletic expertise, setting a new standard for Indian-made shoes that rivals global competitors.Tailored for Indian Athletes.",
+    "price": "2300.00",
+    "image": "images/sp7.jpg",
+    "category": "Sports",
+    "url": "https://ateonlineshop.com/products/ate-sprint-gold-running-shoe-elevate-your-run-with-precision-and-style"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 32,
+  "fields": {
+    "shoe_name": "F50 Elite Two Horizons Firm Ground Boots",
+    "shoe_desc": "Unleash your game with the Adidas F50 Elite Two Horizons Firm Ground Boots. Designed for speed and precision, these lightweight boots feature a sleek design with superior traction for firm ground surfaces.",
+    "price": "24999.00",
+    "image": "images/sp8.jpg",
+    "category": "Sports",
+    "url": "https://www.adidas.co.in/f50-elite-two-horizons-firm-ground-boots/IG9114.html"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 33,
+  "fields": {
+    "shoe_name": "Vector X Fantastic Football Shoes",
+    "shoe_desc": "With the growing demand of good health and fitness, Vector X comes up with innovations each day. Whether it’s hard core fitness or trying your hands on your favorite sport, we are there for you. We have taken upon ourselves to make sure you are always young and fit.",
+    "price": "1919.00",
+    "image": "images/sp9.jpg",
+    "category": "Sports",
+    "url": "https://www.jiomart.com/p/fashion/vector-x-fantastic-football-shoes-for-men-blue-orange/595088798"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 34,
+  "fields": {
+    "shoe_name": "TF/FG Football Boots Men Soccer Shoes",
+    "shoe_desc": "TF/FG Football Boots Men Soccer Shoes Professional Society Soccer Cleats Adult Crampon Football Anti-slip Outdoor Sports Sneaker AliExpress pink colour",
+    "price": "4482.00",
+    "image": "images/sp10.jpg",
+    "category": "Sports",
+    "url": "https://melalovesm.best/product_details/70558206.html"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 35,
+  "fields": {
+    "shoe_name": "The Aurous Magnum Laceup Sneakers - All Colors",
+    "shoe_desc": "Despite their sturdy construction, these sneakers are lightweight, allowing for ease of movement and all-day comfort without feeling weighed down.",
+    "price": "1599.00",
+    "image": "images/sn6.jpg",
+    "category": "Sneakers",
+    "url": "https://theaurous.com/products/the-aurous-magnum-laceup-sneakers?_pos=1&_psq=mag&_ss=e&_v=1.0"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 36,
+  "fields": {
+    "shoe_name": "The Aurous Falcon Brown Sneakers",
+    "shoe_desc": "You'll love to slip on a pair of casual shoes by The Aurous. These sneakers can be teamed with slim jeans and a trendy button-down shirt when you're meeting the guys for dinner and drin",
+    "price": "1599.00",
+    "image": "images/sn7.jpg",
+    "category": "Sneakers",
+    "url": "https://theaurous.com/products/the-aurous-falcon-brown-sneakers?_pos=17&_sid=e56204808&_ss=r"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 37,
+  "fields": {
+    "shoe_name": "The Aurous Evoke Laceup Sneakers",
+    "shoe_desc": "You'll love to slip on a pair of casual shoes by The Aurous. These Blue and Yellow sneakers can be teamed with slim jeans and a trendy button-down shirt when you're meeting the guys for dinner and drinks.",
+    "price": "1499.00",
+    "image": "images/sn8.jpg",
+    "category": "Sneakers",
+    "url": "https://theaurous.com/products/copy-of-the-aurous-bruiser-laceup-sneakers?_pos=36&_sid=e56204808&_ss=r"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 38,
+  "fields": {
+    "shoe_name": "The Aurous Windstorm Carbon Black",
+    "shoe_desc": "An ideal blend of comfort and style is these carbon black lace-up sneakers. A go-to pick for every urbane lad that wants to make a style statement. Vegan leather of the best quality, Airmax outsole, robust stitching, and quality foam for insole are a few quality traits that define these sneakers best.",
+    "price": "1499.00",
+    "image": "images/sn9.jpg",
+    "category": "Sneakers",
+    "url": "https://theaurous.com/products/the-aurous-windstorm-carbon-black-laceup-sneakers?_pos=2&_sid=e56204808&_ss=r"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 39,
+  "fields": {
+    "shoe_name": "The Aurous Windstorm Ocean Blue",
+    "shoe_desc": "With the theme of the ocean, these sneakers are a must-have for everyone seeking a classy personality that everyone else would like to follow. The hues, ocean blue, and beige will grab the attention of every spectator in a mere glimpse.",
+    "price": "1499.00",
+    "image": "images/sn10.jpg",
+    "category": "Sneakers",
+    "url": "https://theaurous.com/products/the-aurous-windstorm-ocean-blue-laceup-sneakers?_pos=9&_sid=e56204808&_ss=r"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 40,
+  "fields": {
+    "shoe_name": "Bacca Bucci Bolt",
+    "shoe_desc": "Durable Pliable Non-Slip Sole: Out-Sole of these Shoes is wrapped with Natural Rubber and highly elastic EVA, which make this shoe anti-slip soft and provides max- comfort to your feet.\r\nBreathable Mesh: Upper of these Bacca Bucci Trail Running shoes has good air permeability and bending resistance which helps in providing the max comfort.",
+    "price": "1599.00",
+    "image": "images/c6.jpg",
+    "category": "Casual",
+    "url": "https://baccabucci.com/products/mens-running-shoes-bolt-max-comfort-trail-bacca-bucci"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 41,
+  "fields": {
+    "shoe_name": "Bacca Bucci Scott",
+    "shoe_desc": "This Ankle Boots for Men support a comfortable, secure fit and extended lacing that ensures the boot stays in place. Superior leather and fabric lining, breathable, soft, and comfortable for a better wearing experience.\r\nNON-SILP - The upper is sturdy and able to withstand long wear, The grooved rubber outsole has a great grip, that keeps you safe from slipping on any outdoor activities.",
+    "price": "1499.00",
+    "image": "images/b6.jpg",
+    "category": "Boots",
+    "url": "https://baccabucci.com/products/suede-boots-scott-4-eye-high-top-ankle-boots-bacca-bucci"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 42,
+  "fields": {
+    "shoe_name": "Bacca Bucci Ranger Dunks",
+    "shoe_desc": "The anti-slip and rubber outsole design provides excellent anti-slip and shock-proof performance, making you more comfortable and stable to wear, without worrying about falling.",
+    "price": "1499.00",
+    "image": "images/c7.jpg",
+    "category": "Casual",
+    "url": "https://baccabucci.com/products/bacca-bucci-ranger-dunks-low-top-classic-sneakers"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 43,
+  "fields": {
+    "shoe_name": "Men Colorblocked White and Green Lifestyle Casual Sneakers",
+    "shoe_desc": "Experience Comfort and Performance with Red Tape's Lifestyle Casual Shoes for Men. These Shoes Feature A Responsive Insole That Absorbs Shock with Every Step, While The Durable Sole Provides Superior Traction.",
+    "price": "2759.00",
+    "image": "images/c8.jpg",
+    "category": "Casual",
+    "url": "https://www.nykaafashion.com/red-tape-men-colorblocked-white-and-green-lifestyle-casual-sneakers/p/18463772"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 44,
+  "fields": {
+    "shoe_name": "Multi-Color Slayer Korean Style  Sneakers",
+    "shoe_desc": "Unleash your inner style warrior with Bacca Bucci SLAYER Korean Style Low Top Streetwear Sneakers for men. These flat, athletic-inspired shoes combine comfort and cutting-edge fashion.",
+    "price": "1855.00",
+    "image": "images/c9.jpg",
+    "category": "Casual",
+    "url": "https://www.nykaafashion.com/bacca-bucci-multi-color-slayer-korean-style-low-top-streetwear-sneakers-for-men/p/13640805"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 45,
+  "fields": {
+    "shoe_name": "Louis Philippe Men Maroon Loafers",
+    "shoe_desc": "Step out in style with this maroon pair of loafers by Louis Philippe. Made with high-quality material, they are designed to perfection. It features round toe shape with slip on closur",
+    "price": "2950.00",
+    "image": "images/c10.jpg",
+    "category": "Casual",
+    "url": "https://www.nykaafashion.com/louis-philippe-men-maroon-loafers/p/16666659"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 46,
+  "fields": {
+    "shoe_name": "BUCKAROO Jaripeo XIOMAR",
+    "shoe_desc": "Every wardrobe requires a pair or two of comfortable, wear-with-everything-you-own shoes. This pair from BUCKAROO will surely be a smart choice. Team yours with an Oxford shirt and trousers for a smart ensemble",
+    "price": "2380.00",
+    "image": "images/c11.jpg",
+    "category": "Casual",
+    "url": "https://www.nykaafashion.com/buckaroo-xiomar-premium-vegan-leather-brown-casual-shoes-for-men/p/8526050"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 47,
+  "fields": {
+    "shoe_name": "WOODLAND Men Cashew Brown Casual Loafers",
+    "shoe_desc": "WOODLAND Men Cashew Brown Casual Loafers at nykafashion",
+    "price": "2198.00",
+    "image": "images/c12.jpg",
+    "category": "Casual",
+    "url": "https://www.nykaafashion.com/woodland-men-cashew-brown-casual-loafers/p/18420515"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 48,
+  "fields": {
+    "shoe_name": "DOC Sneakers Austin Devil's Torch Black Sneakers",
+    "shoe_desc": "Premium Vegan Leather Upper And Super Soft Biowashed Skinfit Lining, Light In Weight And Comfortable, Tpr Out-Sole, Simple Yet Trendy Lace-Ups Sneakers Goes Well With Shorts And Jeans. Designed And Made In India.",
+    "price": "3450.00",
+    "image": "images/sn11.jpg",
+    "category": "Sneakers",
+    "url": "https://www.nykaafashion.com/doc-sneakers-austin-devil-s-torch-black-sneakers/p/16580134"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 49,
+  "fields": {
+    "shoe_name": "Bacca Bucci Blue Attitude  sneakers",
+    "shoe_desc": "Elevate your streetwear game with Bacca Bucci ATTITUDE Korean style High-top Sneakers. These athletic-inspired shoes for men are a perfect blend of fashion and functionality",
+    "price": "2400.00",
+    "image": "images/sn12.jpg",
+    "category": "Sneakers",
+    "url": "https://www.nykaafashion.com/bacca-bucci-blue-attitude-korean-style-high-top-streetwear-sneakers/p/13640789"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 50,
+  "fields": {
+    "shoe_name": "Vector X Metallica Non Marking Badminton Shoes",
+    "shoe_desc": "Introducing the Vector X Metallica Non-Marking Badminton shoes, a perfect fusion of style, performance, and innovation. Designed to elevate your badminton experience.",
+    "price": "2499.00",
+    "image": "images/sp11.jpg",
+    "category": "Sports",
+    "url": "https://www.nykaafashion.com/vector-x-metallica-non-marking-badminton-shoes-red-black/p/12670055"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 51,
+  "fields": {
+    "shoe_name": "Campus Mike Black Running Shoes",
+    "shoe_desc": "Make a strong style statement with this comfortable pair of black sports shoes from Campus. It features a lace-up fastening and a high-quality mesh material which makes it durable and easy to maintain.",
+    "price": "1460.00",
+    "image": "images/sp12.jpg",
+    "category": "Sports",
+    "url": "https://www.nykaafashion.com/campus-mike-n-black-running-shoes/p/2311762"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 52,
+  "fields": {
+    "shoe_name": "Men Chocolate Solid Pattern Lace Up Leather Boots",
+    "shoe_desc": "Move out in style with this pair of boots by EZOK. Made with high-quality leather, these mid-top boots feature a secure lace-up closure",
+    "price": "5243.00",
+    "image": "images/b7.jpg",
+    "category": "Boots",
+    "url": "https://www.nykaafashion.com/ezok-men-chocolate-solid-pattern-lace-up-leather-boots/p/8480837"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 53,
+  "fields": {
+    "shoe_name": "LAYASA Men Ankle-Length Lace-Up Boots",
+    "shoe_desc": "Step up your style with Layasa Men’s Ankle-Length Lace-Up Boots in a timeless tan finish. Featuring a durable build and comfortable fit, these boots are perfect for casual and semi-formal occasions. Add a touch of sophistication to your wardrobe with this versatile pair.",
+    "price": "780.00",
+    "image": "images/b8.jpg",
+    "category": "Boots",
+    "url": "https://www.ajio.com/layasa-men-ankle-length-lace-up-boots-/p/467072244_tan"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 54,
+  "fields": {
+    "shoe_name": "Men Logo Embossed Lace-Up Boots",
+    "shoe_desc": "Elevate your look with Desiderio Men’s Logo-Embossed Ankle-Length Lace-Up Boots in classic black. Crafted for durability and style, these boots feature a sleek design with embossed detailing for a premium touch. Perfect for both casual and formal settings, they’re a wardrobe essential.",
+    "price": "1890.00",
+    "image": "images/b9.jpg",
+    "category": "Boots",
+    "url": "https://www.ajio.com/desiderio-men-logo-embossed-ankle-length-lace-up-boots/p/700419480_black"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 55,
+  "fields": {
+    "shoe_name": "FOOTLOOSE Men Ankle-Length Lace-Up Boots",
+    "shoe_desc": "Make a bold statement with Footloose Men’s Ankle-Length Lace-Up Boots in striking blue. Combining rugged style with lasting comfort, these boots are perfect for casual outings or adventures.",
+    "price": "780.00",
+    "image": "images/b10.jpg",
+    "category": "Boots",
+    "url": "https://www.ajio.com/footloose-men-ankle-length-lace-up-boots/p/700426097_blue"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 56,
+  "fields": {
+    "shoe_name": "Zoom Shoes Mens Lace-Ups Casual Boots",
+    "shoe_desc": "If rugged yet elegant looks are your thing, then these ankle leather boots are for you! The minimal detail on this pair is a sure-shot USP.",
+    "price": "2756.00",
+    "image": "images/b11.jpg",
+    "category": "Boots",
+    "url": "https://www.nykaafashion.com/zoom-shoes-mens-lace-ups-casual-boots-black/p/15306124"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 57,
+  "fields": {
+    "shoe_name": "Mid Top Faux Leather Casual Boots",
+    "shoe_desc": "Styli Men's Tan High Top Faux Leather Biker Lace-Up Boots. Upper Material: Faux Leather, Sole Material: Tpr. Features Biker Boot Style, Solid Color, Round Toe, Lace-Up Closure, and High-Top Design.",
+    "price": "1375.00",
+    "image": "images/b12.jpg",
+    "category": "Boots",
+    "url": "https://www.nykaafashion.com/styli-men-mid-top-faux-leather-biker-tan-lace-up-casual-boots/p/18489113"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 58,
+  "fields": {
+    "shoe_name": "Vector X Metallica Non Marking Badminton Shoes",
+    "shoe_desc": "Introducing the Vector X Metallica Non-Marking Badminton shoes, a perfect fusion of style, performance, and innovation. Designed to elevate your badminton experience.",
+    "price": "2499.00",
+    "image": "images/sp13.jpg",
+    "category": "Sports",
+    "url": "https://www.nykaafashion.com/vector-x-metallica-non-marking-badminton-shoes-blue-black/p/12670054"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 59,
+  "fields": {
+    "shoe_name": "U.S. POLO ASSN. Men Sport Sneakers",
+    "shoe_desc": "Step into style and stride with confidence with this pair of white walking shoes by U.S. POLO ASSN. Made with good quality mesh, it features lace-ups closure and round toe.",
+    "price": "3000.00",
+    "image": "images/sp14.jpg",
+    "category": "Sports",
+    "url": "https://www.nykaafashion.com/u-s-polo-assn-men-meng-white-walking-shoes/p/13780527"
+  }
+},
+{
+  "model": "myapp.shoe",
+  "pk": 60,
+  "fields": {
+    "shoe_name": "ww",
+    "shoe_desc": "ww",
+    "price": "200.00",
+    "image": "images/c12.jpg",
+    "category": "Casual",
+    "url": "https://app.joinsuperset.com/join/#/signup/student/jobprofiles/c10ac320-3871-4fb2-9053-d8a58b52ea18"
+  }
+}
+]

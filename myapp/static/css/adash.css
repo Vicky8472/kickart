@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #000000;
+  margin: 0;
+}
+
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar-con {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  background: #2c3e50;
+  color: #ecf0f1;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-con {
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #34495e;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.menu-con {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.menu-item {
+  padding: 15px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #bdc3c7;
+  transition: background 0.3s, color 0.3s;
+}
+
+#active {
+  background: #2f567d;
+  color: #ffffff;
+}
+
+.menu-item:hover {
+  background: #2f7d5f;
+  color: #ffffff;
+}
+
+.main-con {
+  flex: 1;
+  padding: 0;
+  overflow-y: auto;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+.add-product-con {
+  padding: 20px;
+  background-color: #6ab76f;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: calc(100% - 40px); /* fills main-con minus margins */
+}
+
+.section-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #000000;
+  text-align: center;
+  font-family: inherit;
+}
+
+.add-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-group input[type="file"] {
+  padding: 15px;
+}
+
+#product-description {
+  width: auto;
+  height: 40px;
+}
+
+.add-product-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.add-product-btn:hover {
+  background-color: #2980b9;
+}
+
+#product-link {
+  width: auto;
+  height: 40px;
+}

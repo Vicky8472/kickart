@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="icon" href="{% static 'images/logo.png' %}" type="image/x-icon">
+    <link rel="stylesheet" href="{% static 'css/adlog.css' %}">
+</head>
+<body>
+    <div class="container">
+        <div class="image-section">
+            <img src="{% static 'images/alog.jpg' %}" alt="Illustration of a person at a door" />
+        </div>
+        <div class="form-section">
+            <h1>Login to Dashboard</h1>
+
+            {% if error %}
+              <p style="color:#ff4d4d; background:rgba(255,77,77,0.1); border:1px solid #ff4d4d; padding:10px 14px; border-radius:6px; margin-bottom:12px;">{{ error }}</p>
+            {% endif %}
+
+            <form method="POST" action="{% url 'admin_login' %}">
+                {% csrf_token %}
+                
+       
+                <input type="text" style="display: none;" autocomplete="username">
+                <input type="password" style="display: none;" autocomplete="current-password">
+
+               
+                <label for="username">Username</label>
+                <input type="text" id="username" name="user_name" required autocomplete="off">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="user_pass" required autocomplete="off">
+
+                <center>
+                    <button type="submit">LOGIN</button>
+                </center>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

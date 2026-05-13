@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  {% load static %}
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="{% static 'images/logo.png' %}" type="image/x-icon">
+  <title>Edit Product</title>
+  <link rel="stylesheet" href="{% static 'css/adash.css' %}">
+</head>
+<body>
+  <div class="main-layout">
+    <div class="sidebar-con">
+      <div class="brand-con">
+        <h2 class="brand-name">Admin Panel</h2>
+      </div>
+      <div class="menu-con">
+        <a href="{% url 'adash' %}"><div class="menu-item">Add Product</div></a>
+        <a href="{% url 'admin_logout' %}"><div class="menu-item">Logout</div></a>
+      </div>
+    </div>
+
+    <div class="main-con">
+      <section class="add-product-con">
+        <h2 class="section-title">Edit — {{ shoe.shoe_name }}</h2>
+
+        <form class="add-product-form" method="POST" enctype="multipart/form-data">
+          {% csrf_token %}
+          <div class="form-group">
+            <label>Product Name:</label>
+            {{ form.shoe_name }}
+          </div>
+          <div class="form-group">
+            <label>Description:</label>
+            {{ form.shoe_desc }}
+          </div>
+          <div class="form-group">
+            <label>Price:</label>
+            {{ form.price }}
+          </div>
+          <div class="form-group">
+            <label>Category:</label>
+            {{ form.category }}
+          </div>
+          <div class="form-group">
+            <label>Product Link:</label>
+            {{ form.url }}
+          </div>
+          <div class="form-group">
+            <label>Product Image:</label>
+            {{ form.image }}
+          </div>
+          <div class="form-group" style="display:flex; gap:12px;">
+            <button type="submit" class="add-product-btn">Save Changes</button>
+            <a href="{% url 'adash' %}" style="display:inline-block; padding:10px 20px; background:#555; color:#fff; border-radius:4px; text-decoration:none;">Cancel</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
