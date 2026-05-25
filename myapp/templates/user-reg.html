@@ -1,53 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    {% load static %}
+  {% load static %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
-  <title>User Registration</title>
+  <link rel="icon" href="{% static 'images/logo-H.svg' %}" type="image/x-icon">
+  <title>Sign Up — KickArt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{% static 'css/user-reg.css' %}">
 </head>
-<body style=" background-color: #2b1c1c;">
-  <div class="form-logo">
-    <img src="{% static 'images/logos.png' %}" alt="Brand Logo" class="logo" style="height: 100px;width: auto;border-radius: 0% ;">
-  </div>
+<body>
+  <div class="login-wrapper">
 
-  
-
-  <!-- Form Container -->
-  <div class="container">
-    <div class="form-section">
-      <h1>Sign Up</h1>
-      <p class="message">Create your KickArt account.</p>
-      {% if username_exists %}
-        <p style="color:#ff4d4d; background:rgba(255,77,77,0.1); border:1px solid #ff4d4d; padding:10px 14px; border-radius:6px; margin-bottom:12px;">Username already taken. Please choose a different one.</p>
-      {% endif %}
-      {% if email_exists %}
-        <p style="color:#ff4d4d; background:rgba(255,77,77,0.1); border:1px solid #ff4d4d; padding:10px 14px; border-radius:6px; margin-bottom:12px;">An account with that email already exists.</p>
-      {% endif %}
-      <form method="POST" action="{% url 'user_register' %}">
-        {% csrf_token %}
-        <div class="input-group">
-          <label for="username">Username</label>
-          <input type="text" id="username" name="username" placeholder="Enter your username" required>
-        </div>
-        <div class="input-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="Enter your email" required>
-        </div>
-        <div class="input-group">
-          <label for="password">Password</label>
-          <input type="password" id="password" name="password" placeholder="Create password" required>
-        </div>
-        <button type="submit" class="register-btn">Register</button>
-      </form>
+    <!-- Left branding panel -->
+    <div class="login-left">
+      <div class="brand">
+        <img src="{% static 'images/logo-H.svg' %}" alt="KickArt Logo" class="brand-logo">
+        <h1 class="brand-name">Kick<span>Art</span></h1>
+        <p class="brand-tagline">"Every step is your signature,<br>every shoe is a work of art"</p>
+      </div>
+      <p class="brand-sub">The Ultimate Hub For Your Brand Search</p>
     </div>
-  </div>
 
-  <!-- Footer -->
-  <div class="footer">
-    Already have an account? <a href="{% url 'user_login' %}">Sign In</a>
+    <!-- Right form panel -->
+    <div class="login-right">
+      <div class="form-card">
+        <h2>Create Account</h2>
+        <p class="form-sub">Join KickArt today</p>
+
+        {% if username_exists %}
+          <p class="error-msg">Username already taken. Please choose a different one.</p>
+        {% endif %}
+        {% if email_exists %}
+          <p class="error-msg">An account with that email already exists.</p>
+        {% endif %}
+
+        <form method="POST" action="{% url 'user_register' %}">
+          {% csrf_token %}
+          <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+          </div>
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Create a password" required>
+          </div>
+          <button type="submit" class="login-btn">Register</button>
+        </form>
+
+        <p class="signup-text">Already have an account? <a href="{% url 'user_login' %}">Sign In</a></p>
+      </div>
+    </div>
+
   </div>
 </body>
 </html>

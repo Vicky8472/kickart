@@ -4,52 +4,54 @@
   {% load static %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
-  <title>User Login</title>
+  <link rel="icon" href="{% static 'images/logo-H.svg' %}" type="image/x-icon">
+  <title>Login — KickArt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{% static 'css/user-log.css' %}">
 </head>
-<body style="background-image: url('{% static 'images/log.jpg' %}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-  <!-- Logo Section -->
-  <div class="form-logo" style="background-color: black;margin-top: 0px;">
-    <img src="{% static 'images/logos.png' %}" alt="Brand Logo" class="logo" style="height: 100px;width: auto;border-radius: 0% ;">
-  </div>
+<body>
+  <div class="login-wrapper">
 
-  <!-- Form Container -->
-  <div class="container" >
-    <div class="form-section">
-      <h1>Welcome Back</h1>
-      <p class="message">Welcome, User! Please log in to continue.</p>
-      
-      {% if error %}
-        <p style="color:#ff4d4d; background:rgba(255,77,77,0.1); border:1px solid #ff4d4d; padding:10px 14px; border-radius:6px; margin-bottom:12px;">{{ error }}</p>
-      {% endif %}
-      
-      <!-- Form to login -->
-      <form method="POST" action="{% url 'user_login' %}">
-        {% csrf_token %}
-        <div class="input-group">
+    <!-- Left branding panel -->
+    <div class="login-left">
+      <div class="brand">
+        <img src="{% static 'images/logo-H.svg' %}" alt="KickArt Logo" class="brand-logo">
+        <h1 class="brand-name">Kick<span>Art</span></h1>
+        <p class="brand-tagline">"Every step is your signature,<br>every shoe is a work of art"</p>
+      </div>
+      <p class="brand-sub">The Ultimate Hub For Your Brand Search</p>
+    </div>
+
+    <!-- Right form panel -->
+    <div class="login-right">
+      <div class="form-card">
+        <h2>Welcome Back</h2>
+        <p class="form-sub">Sign in to your account</p>
+
+        {% if error %}
+          <p class="error-msg">{{ error }}</p>
+        {% endif %}
+
+        <form method="POST" action="{% url 'user_login' %}">
+          {% csrf_token %}
+          <div class="input-group">
             <label for="username">Username</label>
             <input type="text" id="username" name="username" placeholder="Enter your username" required>
-        </div>
-        <div class="input-group">
+          </div>
+          <div class="input-group">
             <label for="password">Password</label>
             <input type="password" id="password" name="password" placeholder="Enter your password" required>
-        </div>
-    
-        <button type="submit" class="login-btn">Login</button>
-      </form>
-      <p style="margin-top:12px; font-size:13px; text-align:center;">
-        <a href="{% url 'forgot_password' %}" style="color:#f3a847;">Forgot password?</a>
-      </p>
-    
-    
-    
-    </div>
-  </div>
+          </div>
+          <div class="form-options">
+            <a href="{% url 'forgot_password' %}" class="forgot-link">Forgot password?</a>
+          </div>
+          <button type="submit" class="login-btn">Login</button>
+        </form>
 
-  <!-- Footer -->
-  <div class="footer">
-    Don't have an account? <a href="{% url 'user_register' %}">Sign Up</a>
+        <p class="signup-text">Don't have an account? <a href="{% url 'user_register' %}">Sign Up</a></p>
+      </div>
+    </div>
+
   </div>
 </body>
 </html>

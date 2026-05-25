@@ -5,11 +5,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kickart</title>
-  <link rel="icon" href="{% static 'images/logos.png' %}"type="image/x-icon">
+  <link rel="icon" href="{% static 'images/logo-H.svg' %}"type="image/x-icon">
   <link rel="stylesheet" href="{% static 'css/home.css' %}">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
+      * { font-family: 'Poppins', Arial, sans-serif !important; }
+      .hero-text h1 { font-family: 'Oswald', sans-serif !important; font-size: 4rem !important; letter-spacing: 3px !important; font-weight: 700 !important; }
+      .con-1 .text-container h2, .con-2 .text-container h2, .con-3 .text-container h2, .con-4 .text-container h2 { font-family: 'Bebas Neue', sans-serif !important; font-size: 2.4rem !important; letter-spacing: 2px !important; }
       .page{
     margin-top: 70px;
+    padding-bottom: 20px;
     background-image: url('/static/images/sl1.jpg');
     background-position: center;
     background-repeat: no-repeat;
@@ -27,7 +32,7 @@
   <header>
     <nav>
       <div class="logo">
-        <img src="{% static 'images/logos.png' %}" alt="Kickart Logo" >
+        <img src="{% static 'images/logo-H.svg' %}" alt="Kickart Logo" >
         <span>The Ultimate Hub For Your Brand Search</span>
       </div>
       <ul class="nav-links">
@@ -58,12 +63,12 @@
       <div class="hero-images">
         <div class="shoe-container">
           <img src="{% static 'images/sl1.jpg' %}" alt="Kickart Shoe" class="main-shoe" id="shoe1">
-          <img src="{% static 'images/sl2.jpg' %}" alt="Kickart Shoe 2" class="main-shoe" id="shoe2" style="display:none;">
-          <img src="{% static 'images/sl3.jpg' %}" alt="Kickart Shoe 3" class="main-shoe" id="shoe3" style="display:none;">
-          <img src="{% static 'images/sl4.jpg' %}" alt="Kickart Shoe 4" class="main-shoe" id="shoe4" style="display:none;">
+          <img src="{% static 'images/sl2.jpg' %}" alt="Kickart Shoe 2" class="main-shoe" id="shoe2">
+          <img src="{% static 'images/sl3.jpg' %}" alt="Kickart Shoe 3" class="main-shoe" id="shoe3">
+          <img src="{% static 'images/sl4.jpg' %}" alt="Kickart Shoe 4" class="main-shoe" id="shoe4">
+          <button class="carousel-arrow prev" onclick="moveSlide(-1)">&#10094;</button>
+          <button class="carousel-arrow next" onclick="moveSlide(1)">&#10095;</button>
         </div>
-        <button class="carousel-arrow prev" onclick="moveSlide(-1)">&#10094;</button>
-        <button class="carousel-arrow next" onclick="moveSlide(1)">&#10095;</button>
       </div>
     </section>
   </div>
@@ -133,8 +138,9 @@
 <footer class="footer">
   <div class="footer-container">
     <div class="footer-logo">
-      <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 150px;">
-      <p>KickArt - Your Ultimate Shoe Destination</p>
+      <img src="{% static 'images/logo-H.svg' %}" alt="KickArt Logo">
+      <p class="footer-brand-name">KickArt</p>
+      <p class="footer-tagline">Your Ultimate Shoe Destination</p>
     </div>
     <div class="footer-links">
       <h3>Quick Links</h3>
@@ -155,18 +161,16 @@
       </ul>
     </div>
     <div class="footer-right">
-      <h3>Contact Information</h3>
-      <p>If you have any questions, feel free to contact us:</p>
+      <h3>Contact Us</h3>
       <ul>
-        <li>Email: <a>info@kickart.com</a></li>
-        <li>Phone: +1 234 567 890</li>
-        <li>Address: 123 Shoe Street, City, brazil</li>
+        <li>&#9993; info@kickart.com</li>
+        <li>&#9742; +1 234 567 890</li>
+        <li>&#9679; 123 Shoe Street, City, Brazil</li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>THIS IS A PROJECT WORK FOR EDUCATIONAL PURPOSE ONLY!!</p>
-    <p>&copy; 2024 KickArt. All Rights Reserved.</p>
+    <p>&copy; 2024 KickArt. All Rights Reserved. &nbsp;|&nbsp; For Educational Purpose Only</p>
   </div>
 </footer>
 
@@ -177,34 +181,41 @@
     let currentIndex = 0;
     const images = document.querySelectorAll('.main-shoe');
     const totalImages = images.length;
+    let sliding = false;
+
+    images[currentIndex].classList.add('active');
 
     function moveSlide(direction) {
-      images[currentIndex].style.display = 'none';   // current image hidden
-      currentIndex = (currentIndex + direction + totalImages) % totalImages; // chanegs the cureent index based on the direction 
-      images[currentIndex].style.display = 'block';  // current image is displayed
-    }
-  // 1.eg image 1 is there .. when next arrow clicked image 1 is hidden
-  //2. and current index will change based on direction currentIndex = (currentIndex + direction + totalImages) % totalImages; 
-  //( o +1+4)%4=6%2 is 2 .. so current index is 2 
-  //3. now 2nd image is displayed
+      if (sliding) return;
+      sliding = true;
+      const oldIndex = currentIndex;
+      currentIndex = (currentIndex + direction + totalImages) % totalImages;
+      const incoming = images[currentIndex];
+      const outgoing = images[oldIndex];
 
- 
+      incoming.style.setProperty('--slide-from', direction > 0 ? '100%' : '-100%');
+      outgoing.style.setProperty('--slide-to', direction > 0 ? '-100%' : '100%');
+
+      outgoing.classList.add('exit');
+      outgoing.classList.remove('active');
+      incoming.classList.add('active');
+
+      setTimeout(() => {
+        outgoing.classList.remove('exit');
+        sliding = false;
+      }, 520);
+    }
+
+    setInterval(function() { moveSlide(1); }, 4000);
+
     window.onload = function() {
-        var username = "{{ request.session.username }}";  // Check the session variable
-        
+        var username = "{{ request.session.username }}";
         if (username) {
-            
             var loginLink = document.getElementById('login-link');
-            if (loginLink) {
-                loginLink.innerHTML = username;
-                loginLink.href = "#"; 
-            }
+            if (loginLink) { loginLink.innerHTML = username; loginLink.href = "#"; }
         }
     };
-    // username gets the uname from session after login 
-    //  if username exists loginlink.html changes the html to username otherwise not 
 
-    
    
   </script>
 </body>

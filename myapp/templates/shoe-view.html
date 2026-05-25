@@ -5,24 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ shoe.shoe_name }} | KickArt</title>
-    <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
+    <link rel="icon" href="{% static 'images/logo-H.svg' %}" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'css/shoe-view.css' %}">
-    <style>
-        .top-section .description {
-    margin-top: 8px;
-    line-height: 1.5;
-    max-height: calc(1.5em * 10); /* Limit to 7 lines */
-    overflow: hidden;
-    text-overflow: ellipsis;
-    font-size: 1.2rem;
-  }
-    </style>
 </head>
 <body>
     <header>
         <nav>
             <div class="logo">
-                <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 70px; width: 70px;">
+                <img src="{% static 'images/logo-H.svg' %}" alt="KickArt Logo">
                 <span>The Ultimate Hub For Your Brand Search</span>
             </div>
             <ul class="nav-links">
@@ -76,44 +67,42 @@
     </div>
 
     <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-logo">
-                <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 120px;">
-                <p>KickArt - Your Ultimate Shoe Destination</p>
-            </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <ul>
-                    <li><a href="{% url 'home' %}">Home</a></li>
-                   
-                    <li><a href="{% url 'about' %}">About Us</a></li>
-
-                    <li><a href="#">Terms of Service</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                </ul>
-            </div>
-            <div class="footer-newsletter">
-                <h3>Subscribe to our Newsletter</h3>
-                <p>Stay updated with the latest collections and offers!</p>
-                <form>
-                    <input type="email" placeholder="Enter your email" required>
-                    <button type="submit">Subscribe</button>
-                </form>
-            </div>
-            <div class="footer-categories">
-                <h3>Shop by Category</h3>
-                <ul>
-                    <li><a href="#">Sneakers</a></li>
-                    <li><a href="#">Sports</a></li>
-                    <li><a href="#">Casual</a></li>
-                    <li><a href="#">Boots</a></li>
-                </ul>
-            </div>
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="{% static 'images/logo-H.svg' %}" alt="KickArt Logo">
+          <p class="footer-brand-name">KickArt</p>
+          <p class="footer-tagline">Your Ultimate Shoe Destination</p>
         </div>
-        <div class="footer-bottom">
-            <p>THIS IS A PROJECT WORK FOR EDUCATIONAL PURPOSE ONLY!!</p>
-            <p>&copy; 2024 KickArt. All Rights Reserved.</p>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About Us</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
         </div>
+        <div class="footer-categories">
+          <h3>Shop by Category</h3>
+          <ul>
+            <li><a href="#">Sneakers</a></li>
+            <li><a href="#">Sports</a></li>
+            <li><a href="#">Casual</a></li>
+            <li><a href="#">Boots</a></li>
+          </ul>
+        </div>
+        <div class="footer-right">
+          <h3>Contact Us</h3>
+          <ul>
+            <li>&#9993; info@kickart.com</li>
+            <li>&#9742; +1 234 567 890</li>
+            <li>&#9679; 123 Shoe Street, City, Brazil</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 KickArt. All Rights Reserved. &nbsp;|&nbsp; For Educational Purpose Only</p>
+      </div>
     </footer>
 
     <script>

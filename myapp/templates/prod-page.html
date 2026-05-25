@@ -5,21 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product List Page</title>
-    <link rel="icon" href="{% static 'images/logos.png' %}" type="image/x-icon">
+    <link rel="icon" href="{% static 'images/logo-H.svg' %}" type="image/x-icon">
     <link rel="stylesheet" href="{% static 'css/prod-page.css' %}">
 
-    <style>
-        .main-content {
-            margin-left: 220px;
-            padding: 20px;
-            margin-top: 60px; /* Offset content to avoid navbar */
-            background-image: url("{% static 'images/bg1.jpg' %}");
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            filter: brightness(100%);
-        }
-    </style>
 
 </head>
 
@@ -28,7 +16,7 @@
     <header>
         <nav>
           <div class="logo">
-            <img src="{% static 'images/logos.png' %}" alt="Kickart Logo" style="height: 70px; width: 70px;">
+            <img src="{% static 'images/logo-H.svg' %}" alt="Kickart Logo" style="height: 70px; width: 70px;">
             <span>The Ultimate Hub For Your Brand Search</span>
           </div>
 
@@ -87,37 +75,43 @@
         <div class="loading-spinner"></div>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-logo">
-                <img src="{% static 'images/logos.png' %}" alt="KickArt Logo" style="height: 100px;">
-                <p>KickArt - Your Ultimate Shoe Destination</p>
-            </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <ul>
-                    <li><a href="{% url 'home' %}">Home</a></li>
-                    <!-- Removed the About Us link -->
-                    <li><a>Contact us</a></li>
-                    <li><a>Terms of Service</a></li>
-                    <li><a>Privacy Policy</a></li>
-                </ul>
-            </div>
-            <div class="footer-categories">
-                <h3>Shop by Category</h3>
-                <ul>
-                    <li><a href="#">Sneakers</a></li>
-                    <li><a href="#">Sports</a></li>
-                    <li><a href="#">Casual</a></li>
-                    <li><a href="#">Boots</a></li>
-                </ul>
-            </div>
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="{% static 'images/logo-H.svg' %}" alt="KickArt Logo">
+          <p class="footer-brand-name">KickArt</p>
+          <p class="footer-tagline">Your Ultimate Shoe Destination</p>
         </div>
-        <div class="footer-bottom">
-            <p>THIS IS A PROJECT WORK FOR EDUCATIONAL PURPOSE ONLY!!</p>
-            <p>&copy; 2024 KickArt. All Rights Reserved.</p>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About Us</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
         </div>
+        <div class="footer-categories">
+          <h3>Shop by Category</h3>
+          <ul>
+            <li><a href="#">Sneakers</a></li>
+            <li><a href="#">Sports</a></li>
+            <li><a href="#">Casual</a></li>
+            <li><a href="#">Boots</a></li>
+          </ul>
+        </div>
+        <div class="footer-right">
+          <h3>Contact Us</h3>
+          <ul>
+            <li>&#9993; info@kickart.com</li>
+            <li>&#9742; +1 234 567 890</li>
+            <li>&#9679; 123 Shoe Street, City, Brazil</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 KickArt. All Rights Reserved. &nbsp;|&nbsp; For Educational Purpose Only</p>
+      </div>
     </footer>
     
 
