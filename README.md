@@ -43,7 +43,7 @@
 ## Local Setup
 
 ```bash
-git clone https://github.com/Vicky8472/kickart.git
+git clone https://github.com/vignesh-krish-dev/kickart.git
 cd kickart
 pip install -r requirements.txt
 python manage.py migrate
